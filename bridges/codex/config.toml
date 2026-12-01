@@ -1,0 +1,5 @@
+# ~/.codex/config.toml
+# Also accept these file names when a directory has no AGENTS.md
+project_doc_fallback_filenames = ["CLAUDE.md", "CONTRIBUTING-AGENTS.md"]
+# Raise the combined instruction size limit (default 32 KiB)
+project_doc_max_bytes = 65536

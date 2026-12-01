@@ -1,0 +1,2 @@
+# Load AGENTS.md as read-only context in every aider session
+read: AGENTS.md

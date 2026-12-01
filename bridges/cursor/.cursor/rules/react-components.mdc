@@ -1,0 +1,9 @@
+---
+description: Conventions for React components
+globs: src/components/**/*.tsx
+alwaysApply: false
+---
+
+- Function components with a named `Props` type; no default exports.
+- Interactive elements must be keyboard accessible and have an accessible name.
+- Co-locate tests as `Component.test.tsx`.

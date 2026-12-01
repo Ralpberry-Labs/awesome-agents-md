@@ -1,0 +1,6 @@
+title: "Awesome AGENTS.md: Real-World Examples and Patterns for Codex, Cursor, Copilot, Gemini CLI and Claude Code"
+description: "Awesome AGENTS.md: real-world AGENTS.md examples and patterns (monorepo nesting, overrides, cross-tool bridges) for Codex, Cursor, GitHub Copilot, Gemini CLI, Antigravity, Aider and Claude Code, plus a tested setup checker."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
